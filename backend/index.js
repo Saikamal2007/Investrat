@@ -12,15 +12,22 @@ require("dotenv").config();
 
 const PORT = process.env.PORT || 5000;
 const url = process.env.MONGO_URL;
-const allowedOrigins = (process.env.CORS_ORIGINS || "http://localhost:3000,http://localhost:5173")
+const configuredOrigins = (process.env.CORS_ORIGINS || "")
   .split(",")
   .map((origin) => origin.trim())
   .filter(Boolean);
+const allowedOrigins = new Set([
+  ...configuredOrigins,
+  "http://localhost:3000",
+  "http://localhost:5173",
+  "https://investrat-frontend.vercel.app",
+  "https://investrat-dashboard.vercel.app",
+]);
 
 const app = express();
 app.use(cors({
   origin: (origin, callback) => {
-    if (!origin || allowedOrigins.includes(origin)) {
+    if (!origin || allowedOrigins.has(origin)) {
       return callback(null, true);
     }
     return callback(new Error("Origin not allowed by CORS"));
