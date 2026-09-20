@@ -2,7 +2,7 @@ import { useContext, useState, useEffect } from "react";
 import axios from "axios";
 import GeneralContext from "./Generalcontext";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_URL = import.meta.env.VITE_API_URL || "https://investrat-api.onrender.com";
 const Holdings = () => {
   const [holdings,setHoldings]=useState([]);
   const { orderVersion } = useContext(GeneralContext);

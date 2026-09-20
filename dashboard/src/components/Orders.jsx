@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import axios from "axios";
 import GeneralContext from "./Generalcontext";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_URL = import.meta.env.VITE_API_URL || "https://investrat-api.onrender.com";
 
 const Orders = () => {
   const [orders, setOrders] = useState([]);

@@ -1,7 +1,8 @@
 import { useState } from "react";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
-const DASHBOARD_URL = import.meta.env.VITE_DASHBOARD_URL || "http://localhost:3000";
+const API_URL = import.meta.env.VITE_API_URL || "https://investrat-api.onrender.com";
+const DASHBOARD_URL =
+    import.meta.env.VITE_DASHBOARD_URL || "https://investrat-dashboard.vercel.app";
 
 function Signup() {
     const [mode, setMode] = useState("register");

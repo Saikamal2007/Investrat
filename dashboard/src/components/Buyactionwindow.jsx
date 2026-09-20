@@ -5,7 +5,7 @@ import GeneralContext from "./Generalcontext";
 
 import "./Buyactionwindow.css";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_URL = import.meta.env.VITE_API_URL || "https://investrat-api.onrender.com";
 
 const Buyactionwindow = ({ uid, mode = "BUY", defaultPrice = 0 }) => {
   const { closeBuyWindow, markOrderUpdated } = useContext(GeneralContext);

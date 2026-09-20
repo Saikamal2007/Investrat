@@ -7,8 +7,10 @@ import Home from "./components/Home";
 
 axios.defaults.withCredentials = true;
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
-const FRONTEND_URL = import.meta.env.VITE_FRONTEND_URL || "http://localhost:5173";
+const API_URL = import.meta.env.VITE_API_URL || "https://investrat-api.onrender.com";
+const FRONTEND_URL =
+  import.meta.env.VITE_FRONTEND_URL ||
+  "https://investrat-frontend-ewljghvgp-sai-kamal.vercel.app";
 
 const AuthGate = () => {
   const [state, setState] = useState({ loading: true, user: null });

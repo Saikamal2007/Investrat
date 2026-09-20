@@ -2,8 +2,10 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import axios from "axios";
 import logo from "../assets/spool.png";
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
-const FRONTEND_URL = import.meta.env.VITE_FRONTEND_URL || "http://localhost:5173";
+const API_URL = import.meta.env.VITE_API_URL || "https://investrat-api.onrender.com";
+const FRONTEND_URL =
+  import.meta.env.VITE_FRONTEND_URL ||
+  "https://investrat-frontend-ewljghvgp-sai-kamal.vercel.app";
 const Menu = ({ user }) => {
   const [selectedMenu,setSelectedMenu] = useState(0);
   const [isProfileOpen, setIsProfileOpen] = useState(false);
